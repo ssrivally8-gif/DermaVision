@@ -1,0 +1,5 @@
+rule,accepted,correct,errors,accepted_accuracy,melanoma_accepted,melanoma_correct
+All,1489,1131,358,0.7595701813297515,159,67
+Confidence alone,928,839,89,0.9040948275862069,53,28
+Confidence only at matched count,928,839,89,0.9040948275862069,53,28
+Dual check,928,839,89,0.9040948275862069,53,28

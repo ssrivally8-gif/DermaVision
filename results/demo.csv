@@ -1,0 +1,12 @@
+file,actual,decision,confidence,agreement
+01 ISIC_0024334.jpg,nv,nv,0.9924839,1.0
+02 ISIC_0024333.jpg,mel,review,0.596252,1.0
+03 ISIC_0024710.jpg,akiec,bcc,0.91723925,1.0
+04 ISIC_0024358.jpg,bkl,review,0.35527274,0.6
+05 ISIC_0024468.jpg,akiec,akiec,0.87678736,1.0
+06 ISIC_0024345.jpg,bcc,review,0.4890476,0.8
+07 ISIC_0024471.jpg,bkl,bkl,0.7030332,1.0
+08 ISIC_0024845.jpg,df,review,0.60832644,0.6
+09 ISIC_0024449.jpg,mel,review,0.6437628,1.0
+10 ISIC_0024335.jpg,nv,nv,0.94283897,1.0
+11 ISIC_0025606.jpg,vasc,review,0.614936,1.0
